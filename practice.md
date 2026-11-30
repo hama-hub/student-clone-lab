@@ -23,15 +23,31 @@
 <br>
 <br>
 <br>
+
 > 오늘 배운 내용을 한 문장으로 정리해 보세요.
 
 ---
 
-## 나의 한 줄 소감
 css보다 편리한거같다.
-<H1> 이것두 되나
-<H2> 된당
+<H1> 이것두 되나 </H1>
+<H2> 된당 </H2>
 
->이거 좀 괜찮다
+>내 연습
+
 
 `이것`도 괜찮다
+| 이 | 건 | 표 |
+| --- | --- | --- |
+
+[유튜브 바로가기](https://www.youtube.com/signin_prompt?next=https%3A%2F%2Fwww.youtube.com%2F&themeRefresh=1)
+
+
+[x] 체크~~~
+[ ] 쳌
+
+
+
+
+---
+**test**
+~~test~~
